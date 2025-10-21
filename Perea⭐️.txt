@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Perea — Parent Easy Solutions</title>
+<meta name="description" content="Perea helps parents apply for children's passports, school documents, driving licences and other important paperwork. Choose a package and we'll handle the rest." />
+<link rel="canonical" href="https://www.perea.uk/" />
+
+<!-- Open Graph for social sharing -->
+<meta property="og:title" content="Perea — Parent Easy Solutions" />
+<meta property="og:description" content="We handle the paperwork — you handle the parenting. Secure applications for passports, schools, and more." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://www.perea.uk/" />
+<meta property="og:image" content="https://www.perea.uk/logo.png" />
+
+<!-- ✅ PayPal SDK (Use your real client ID below) -->
+<script src="https://www.paypal.com/sdk/js?client-id=YOUR_REAL_CLIENT_ID&currency=GBP"></script>
+
+<style>
+:root {
+  --accent:#2b7cff;
+  --dark:#0f1724;
+  --muted:#6b7280;
+  --card:#ffffff;
+  --bg:#f5f7fb;
+  --success:#1f8a53;
+  --danger:#e03e2d;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  color:var(--dark);
+  background:linear-gradient(180deg,#f8fbff 0%, var(--bg) 100%);
+  -webkit-font-smoothing:antialiased;
+  line-height:1.45;
+  padding-bottom:64px;
+}
+a{color:var(--accent);text-decoration:none}
+header{
+  max-width:1100px;margin:20px auto;padding:18px 20px;
+  display:flex;align-items:center;justify-content:space-between;
+}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{
+  width:56px;height:56px;border-radius:10px;
+  background:linear-gradient(135deg,var(--accent),#4dd1ff);
+  display:flex;align-items:center;justify-content:center;
+  color:white;font-weight:700;font-size:20px;
+  box-shadow:0 6px 18px rgba(43,124,255,0.18);
+}
+nav a{margin-left:18px;color:var(--dark);font-weight:600}
+nav a:hover{color:var(--accent)}
+.hero{max-width:1100px;margin:12px auto 28px;padding:28px 20px;
+  display:grid;grid-template-columns:1fr 420px;gap:26px;align-items:center;
+}
+.hero-card{background:white;padding:28px;border-radius:14px;box-shadow:0 8px 30px rgba(15,23,36,0.06)}
+h1{margin:0 0 10px;font-size:28px}
+p.lead{color:var(--muted);margin:0 0 18px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:10px;font-weight:700;border:0;cursor:pointer;transition:0.2s ease}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 18px rgba(43,124,255,0.14)}
+.btn-primary:hover{opacity:0.9}
+.btn-ghost{background:transparent;border:2px solid rgba(15,23,36,0.06);color:var(--dark)}
+.packages{max-width:1100px;margin:10px auto;padding:0 20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);padding:18px;border-radius:12px;border:1px solid rgba(15,23,36,0.04);box-shadow:0 6px 16px rgba(15,23,36,0.04);text-align:center}
+.card h3{margin:0 0 8px}
+.price{font-weight:800;font-size:22px;margin:8px 0}
+ul.services{list-style:disc;margin:0 0 10px 20px;text-align:left;color:var(--muted);font-size:14px;line-height:1.5}
+.two-col{max-width:1100px;margin:28px auto;padding:0 20px;display:grid;grid-template-columns:1fr 420px;gap:22px;align-items:start}
+label{display:block;font-weight:700;margin:10px 0 6px;font-size:14px}
+input, select, textarea {
+  width:100%;padding:10px;border-radius:8px;border:1px solid #e6e9ef;
+  background:#fff;font-size:14px;
+}
+textarea{min-height:110px;resize:vertical}
+footer{max-width:1100px;margin:36px auto;padding:18px 20px;color:var(--muted);font-size:13px;text-align:center}
+.chatbot{
+  position:fixed;bottom:20px;right:20px;
+  width:70px;height:70px;border-radius:50%;
+  background:var(--accent);color:white;display:flex;align-items:center;justify-content:center;
+  font-size:28px;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,0.2);z-index:1000;
+}
+.chatbox{
+  display:none;position:fixed;bottom:100px;right:20px;width:300px;height:400px;
+  background:white;border-radius:10px;box-shadow:0 6px 20px rgba(0,0,0,0.2);
+  overflow:hidden;flex-direction:column;z-index:1001;
+}
+.chatbox header{
+  background:var(--accent);color:white;padding:10px;font-weight:700;text-align:center;
+}
+.chatbox iframe{flex:1;border:none;width:100%;}
+@media (max-width:980px){.hero,.two-col{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <div class="logo">P</div>
+    <div><strong>Perea</strong><div style="font-size:13px;color:var(--muted)">Parent Easy Solutions</div></div>
+  </div>
+  <nav>
+    <a href="#packages">Packages</a>
+    <a href="#apply">Apply</a>
+    <a href="#privacy">Privacy</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-card">
+    <h1>We handle the paperwork — you handle the parenting.</h1>
+    <p class="lead">Fast, safe, and fully compliant with data protection standards. Perea helps parents apply for passports, school admissions, and more.</p>
+    <button class="btn btn-primary" onclick="document.getElementById('packages').scrollIntoView({behavior:'smooth'})">View Packages</button>
+  </div>
+  <aside style="background:#fff;padding:20px;border-radius:12px;">
+    <h3>Data Protection Assured</h3>
+    <p class="muted">We are GDPR-compliant and use secure encrypted forms. Your data is never shared or sold.</p>
+    <img src="https://www.paypalobjects.com/webstatic/en_US/i/buttons/pp-acceptance-small.png" alt="PayPal Accepted" />
+  </aside>
+</section>
+
+<section id="packages" class="packages">
+  <div class="card">
+    <h3>Basic</h3>
+    <div class="price">£69.99</div>
+    <ul class="services">
+      <li>Child Passport Application</li>
+      <li>ZIP Oyster Card Service</li>
+      <li>Bank Registration Services</li>
+      <li>NI Number Service</li>
+      <li>Nursery & Primary School Application</li>
+      <li>GP Registration</li>
+      <li>NHS Registration</li>
+    </ul>
+    <a href="#apply" class="btn btn-primary" onclick="selectPackage('Basic',69.99)">Pay with PayPal</a>
+  </div>
+
+  <div class="card">
+    <h3>Advance</h3>
+    <div class="price">£119.99</div>
+    <ul class="services">
+      <li>Adult Passport Application</li>
+      <li>Universal Credit Service</li>
+      <li>Carer’s Allowance Application</li>
+      <li>College Level 3 Application</li>
+      <li>University Application</li>
+      <li>Student Finance Application</li>
+    </ul>
+    <a href="#apply" class="btn btn-primary" onclick="selectPackage('Advance',119.99)">Pay with PayPal</a>
+  </div>
+
+  <div class="card">
+    <h3>Premium</h3>
+    <div class="price">£199.99</div>
+    <p>All-inclusive document handling with priority processing and full support.</p>
+    <a href="#apply" class="btn btn-primary" onclick="selectPackage('Premium',199.99)">Pay with PayPal</a>
+  </div>
+</section>
+
+<section class="two-col" id="apply">
+  <div>
+    <h2>Apply Now</h2>
+    <p class="muted">Fill in your information and pay securely via PayPal or Visa.</p>
+  </div>
+  <aside>
+    <form id="applyForm" onsubmit="return handleApply(event)">
+      <label for="parentName">Parent/Guardian Name *</label>
+      <input id="parentName" name="parentName" required>
+
+      <label for="parentEmail">Email *</label>
+      <input id="parentEmail" name="parentEmail" type="email" required>
+
+      <label for="parentPhone">Phone *</label>
+      <input id="parentPhone" name="parentPhone" type="tel" required>
+
+      <label for="zip">ZIP / Postcode *</label>
+      <input id="zip" name="zip" required>
+
+      <label for="ni">NI Number (optional)</label>
+      <input id="ni" name="ni">
+
+      <label for="packageSelect">Package</label>
+      <select id="packageSelect" name="packageSelect">
+        <option value="Basic">Basic - £69.99</option>
+        <option value="Advance">Advance - £119.99</option>
+        <option value="Premium">Premium - £199.99</option>
+      </select>
+
+      <div style="margin-top:10px;font-weight:700;">Total: £<span id="totalPrice">69.99</span></div>
+
+      <div id="paypal-button-container" style="margin-top:20px;"></div>
+
+      <p class="muted" style="font-size:12px;margin-top:12px">
+        Your information is encrypted and processed securely.  
+        Read our <a href="#privacy">Privacy Policy</a>.
+      </p>
+    </form>
+  </aside>
+</section>
+
+<section id="privacy" style="max-width:1100px;margin:20px auto;padding:0 20px;">
+  <div class="card">
+    <h3>Data Protection & Privacy</h3>
+    <p class="muted">
+      We comply with the UK Data Protection Act and GDPR. All personal information is stored securely and used only for processing your applications. You can request deletion of your data anytime by contacting us at 
+      <a href="mailto:parenteasysollutions@gmail.com">parenteasysollutions@gmail.com</a>.
+    </p>
+  </div>
+</section>
+
+<footer>
+  © <span id="year"></span> Perea — Parent Easy Solutions
+</footer>
+
+<!-- Chatbot -->
+<div class="chatbot" onclick="toggleChat()">💬</div>
+<div class="chatbox" id="chatbox">
+  <header>Chat with Perea</header>
+  <iframe src="https://www.chatbase.co/chatbot-iframe/YOUR_CHATBOT_ID" title="Chat with Perea"></iframe>
+</div>
+
+<script>
+// Dynamic year
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// Price selector
+function selectPackage(name, price) {
+  document.getElementById('packageSelect').value = name;
+  document.getElementById('totalPrice').textContent = price.toFixed(2);
+  window.scrollTo({top: document.getElementById('apply').offsetTop, behavior:'smooth'});
+  renderPayPal(price, name);
+}
+
+document.getElementById('packageSelect').addEventListener('change', e=>{
+  const val = e.target.value;
+  const price = val==='Basic'?69.99:val==='Advance'?119.99:199.99;
+  document.getElementById('totalPrice').textContent = price.toFixed(2);
+  renderPayPal(price,val);
+});
+
+// ✅ PayPal Render
+function renderPayPal(price, pkg) {
+  const container = document.getElementById('paypal-button-container');
+  container.innerHTML = '';
+  paypal.Buttons({
+    style:{color:'blue',shape:'pill',label:'pay'},
+    createOrder: function(data, actions) {
+      return actions.order.create({
+        purchase_units: [{
+          amount: {value: price.toFixed(2)},
+          description: pkg + ' Package'
+        }]
+      });
+    },
+    onApprove: function(data, actions) {
+      return actions.order.capture().then(function(details) {
+        alert('Payment completed by ' + details.payer.name.given_name + '! Thank you.');
+      });
+    }
+  }).render('#paypal-button-container');
+}
+renderPayPal(69.99,'Basic');
+
+// Chat toggle
+function toggleChat(){
+  const box=document.getElementById('chatbox');
+  box.style.display = box.style.display==='flex'?'none':'flex';
+}
+window.addEventListener('click', e=>{
+  const box=document.getElementById('chatbox');
+  const bot=document.querySelector('.chatbot');
+  if(box.style.display==='flex' && !box.contains(e.target) && !bot.contains(e.target)){
+    box.style.display='none';
+  }
+});
+</script>
+</body>
+</html>
